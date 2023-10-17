@@ -1,17 +1,12 @@
- Desginer Robomover           
-
-version 1.1 ;  Objectives;   *machine will be  automatic
-                             * machine is portable
-                             * machine is user friendly
-                             * easy to use
-  
-version 1.2 ; function;       *it contains signal indicator
-                              *process completion must be calm and hygenic
-                              *drop the object in particular space
-
-
-version 1.3 ;  constraints;  *size of machine is more than 2 to 2 1/2 kg
-                             *cost of machine is 5000
-                             *weight of the object or things carried by machine will be less than 5kg
+[1.1 Question and answer](https://github.com/MadhuAsundi7/Engineering-Exploration/wiki/1.-Problem-Definition#11-question-and-answer)
  
-***  Design a robomover which reduces the human tasks, picks the object from given location, carries and drops it at a particular place. It carries the load of 
+| sl.no           | QUESTION        | ANSWER          | OBJECTIVE/CONSTRAINTS/FUNCTIONS |
+|-----------------|-----------------|-----------------|----------------------------------
+| Row 1, Column 1 | Should the machine be automatic or manual? | semi automatic |
+| Row 2, Column 1 | Machine should be fixed or portable?| portable |
+|  3|What should be the maximum weight of Machine |should not exceed 5 kgs    | 
+|4|What should be the Size of Machine?|3x3x3 cubic feet||
+|5|Should the machine be user friendly?|it should be user friendly
+|6|What other features are expected?|
+|7|How much machine can cost?|
+|8|How much weight it should carry at once|
