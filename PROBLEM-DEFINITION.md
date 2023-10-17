@@ -1,0 +1,3 @@
+The robomover  being implemented to ease the process of sorting, process of moving heavy materials etc.
+Usually the transfer process of the heavy materials is being carried out, using the man power and if the transfer process is repeated for a period of time, 
+it can cause injuries to the operator. By using the particular robot the operator, will no longer have to bent and lift up the heavy loads thus preventing injuries and increasing the efficiency of the work. Operator will make mistakes whether small or big in a while.
