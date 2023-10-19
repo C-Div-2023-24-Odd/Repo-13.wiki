@@ -13,3 +13,11 @@
 |9|How is the object placed in the robot after picking it up?| The object is placed inside the body of the robot| function
 |10|In what directions does the robot move?| The robot moves in 360 degrees| function
 |11|Does the robot notify after the object is placed at the destination?|Yes the robot will notify through a message| function
+
+
+[Problem Definition]
+Design a Robomover which makes human tasks easy by carrying the object and dropping the object at a required destination.
+It carries a load of approximately 500gms including fragile items safely to the destined location.
+It is a semi-automatic portable robot which is user friendly, which weighs around 3-5kgs.
+It is a robot which moves in 360 degrees, picks up the object inside itself and drops the object at the destination and notifies the user through a message.
+
