@@ -10,3 +10,4 @@
 |6|What other features are expected?|
 |7|How much machine can cost?|
 |8|How much weight it should carry at once|
+|9|
