@@ -1,9 +1,11 @@
 3D MODELS
 
 1)Chassis
+
 ![chassi](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/01a073dc-69f1-4ec6-8421-f4f303377b88)
 
-2)Wheels
+2)Wheel
+
 ![wheel](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/96b52d82-c235-4615-aca0-754fcfed76d0)
 
 3)Body Parts Assmbly
