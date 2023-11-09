@@ -1,12 +1,12 @@
 ### NEED STATEMENT
-* Cargo robot
+_* Cargo robot_
 
 ### TEAM GUIDE
-* Hayavadan Kulkarni Sir
+_* Hayavadan Kulkarni Sir_
 
 ### Team members
-1. Vaishnavi M. Havanagi
-2. Shrivani M. Kinnal
-3. Pranav Kadadi
-4. Vinit V. Bangare
-5. Komal M. Lavate
+_1. Vaishnavi M. Havanagi_
+_2. Shrivani M. Kinnal_
+_3. Pranav Kadadi_
+_4. Vinit V. Bangare_
+_5. Komal M. Lavate_
