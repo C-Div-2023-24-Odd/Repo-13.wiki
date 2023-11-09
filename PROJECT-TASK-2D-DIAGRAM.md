@@ -3,20 +3,21 @@ _**2D SKETCH**_
 
 
 
- 1)CHASSI
+ # 1.CHASSIS
 
 ![WhatsApp Image 2023-11-09 at 15 23 16_387aa545](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146096929/d9527c73-47f7-498c-a932-b0140b8587fa)
 ![WhatsApp Image 2023-11-09 at 15 31 42_2070b5c3](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146096929/f65d388d-b92a-42e5-926f-1a2d3eed0709)
 
 
- 2)WHEEL
+# 2.WHEEL
 ![WhatsApp Image 2023-11-09 at 15 36 17_b015e0fc](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146096929/06d23097-19e6-40be-a376-16cc826515cc)
 
 
 
-3)DC MOTOR
+# 3.DC MOTOR
 
-![WhatsApp Image 2023-11-
+![WhatsApp Image 2023-11-09 at 15 46 38_c2ab50fe](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146096929/b7df6cca-674d-48ed-8ae2-51394e04ccc5)
+
 
 4)BODY ASSEMBLY
 
