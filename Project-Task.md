@@ -33,6 +33,11 @@
 
 ![WhatsApp Image 2023-11-09 at 13 58 34_dce8ece9](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/9c8679b5-b992-4a66-b0fb-8a0d8b4c5260)
 
+4)Body Assembly
+
+![WhatsApp Image 2023-11-09 at 13 58 35_b7f34910](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/2e44b3fc-1b1f-49ae-979c-2d36d5ca86a2)
+
+
 
 
 
