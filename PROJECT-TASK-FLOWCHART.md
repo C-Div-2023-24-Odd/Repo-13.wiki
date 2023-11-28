@@ -1,7 +1,6 @@
-# FLOWCHART
-![WhatsApp Image 2023-11-25 at 11 42 10_7d389a93](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/d557cb1e-6027-48cf-bd7b-7122dce0c92f)
+# FLOWCHAT
 
- 
+![main flowchart](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/6fb5cc71-b32e-4b3c-83b0-effb9fea9290)
 
 ##  steppermotor 
 [
