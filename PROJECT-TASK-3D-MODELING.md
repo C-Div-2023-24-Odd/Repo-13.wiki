@@ -1,7 +1,5 @@
 ## _**3D MODELING**_
 
-## final view
-![carrr](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/fd3dff41-80c2-4b76-bebf-564b13069aca)
 
 # 1)CHASSI
 
@@ -11,6 +9,11 @@
 # 2)WHEEL
 
 ![wheel](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/96b52d82-c235-4615-aca0-754fcfed76d0)
+
+
+# view of product
+![carrr](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/d7a669d8-19aa-4f65-b6a9-345ce76bfb8f)
+
 
 # 3)BODY PARTS ASSEMBLY
 
