@@ -1,5 +1,8 @@
 ## _**3D MODELING**_
 
+## final view
+![carrr](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/fd3dff41-80c2-4b76-bebf-564b13069aca)
+
 # 1)CHASSI
 
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/b842229f-925b-4530-8617-d7b679021928)
