@@ -33,8 +33,6 @@
 ## 7)WELDING OF RODS
 ![WhatsApp Image 2023-11-26 at 09 22 23_1dabc62e](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/5df4638a-e10d-4db6-8f33-291924538539)
 
-## 8)ASSEMBLING OF CLAMPS TO THE BODY
-![WhatsApp Image 2023-11-26 at 09 22 23_1dabc62e](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/458525d0-fbf1-4735-917d-e5654039a2f8)
 
 ## 9)SIDE VIEW OF BODY
 ![WhatsApp Image 2023-11-26 at 09 22 24_4085f078](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/1a19f457-7905-4724-b990-ff0ee791a787)
@@ -68,7 +66,7 @@
 ![WhatsApp Image 2023-11-26 at 09 22 28_51b46976](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/655d8d24-21b4-4ca2-a198-016699ee1565)
 
 ## 19)FINAL PRODUCT
-![carrr](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/754ca433-d4c5-4d61-9f32-5ef50dd5c500)
+![cargo 3d](https://github.com/C-Div-2023-24-Odd/Repo-13/assets/146000614/58225814-9aa2-4ce4-9871-73f3a151afaf)
 
 
 
